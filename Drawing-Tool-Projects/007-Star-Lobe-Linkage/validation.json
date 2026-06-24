@@ -1,0 +1,39 @@
+{
+  "unit_system": "Millimeters",
+  "model_bbox": {
+    "diagonal": 457.65052168658127,
+    "max": [
+      170.0,
+      150.0,
+      62.0
+    ],
+    "min": [
+      -170.0,
+      -150.0,
+      0.0
+    ]
+  },
+  "grasshopper_definition": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.gh",
+  "layer_count": 5,
+  "object_type_counts": {
+    "Curve": 7,
+    "Brep": 20,
+    "Annotation": 2
+  },
+  "rhino_model": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.3dm",
+  "grasshopper": {
+    "document_object_count": 69,
+    "drawing_curve_input_count": 1,
+    "solution_error": null,
+    "solution_requested": true,
+    "open_ok": true,
+    "solution_ok": true
+  },
+  "index": "007",
+  "design": "Star-Lobe Linkage",
+  "object_count": 29,
+  "curve_count": 1,
+  "absolute_tolerance": 0.001,
+  "preview_ok": true,
+  "created_at": "2026-06-24 13:55:51"
+}

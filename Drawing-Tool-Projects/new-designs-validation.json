@@ -1,0 +1,197 @@
+[
+  {
+    "unit_system": "Millimeters",
+    "model_bbox": {
+      "diagonal": 456.63552205232565,
+      "max": [
+        170.0,
+        150.0,
+        54.0
+      ],
+      "min": [
+        -170.0,
+        -150.0,
+        0.0
+      ]
+    },
+    "grasshopper_definition": "Drawing-Tool-Projects/003-Petal-Cam-Plotter/003 - Petal Cam Plotter.gh",
+    "layer_count": 5,
+    "object_type_counts": {
+      "Curve": 8,
+      "Brep": 9,
+      "Annotation": 2
+    },
+    "rhino_model": "Drawing-Tool-Projects/003-Petal-Cam-Plotter/003 - Petal Cam Plotter.3dm",
+    "grasshopper": {
+      "document_object_count": 69,
+      "drawing_curve_input_count": 1,
+      "solution_error": null,
+      "solution_requested": true,
+      "open_ok": true,
+      "solution_ok": true
+    },
+    "index": "003",
+    "design": "Petal Cam Plotter",
+    "object_count": 19,
+    "curve_count": 1,
+    "absolute_tolerance": 0.001,
+    "preview_ok": true,
+    "created_at": "2026-06-24 13:55:49"
+  },
+  {
+    "unit_system": "Millimeters",
+    "model_bbox": {
+      "diagonal": 458.65128365676685,
+      "max": [
+        170.0,
+        150.0,
+        69.0
+      ],
+      "min": [
+        -170.0,
+        -150.0,
+        0.0
+      ]
+    },
+    "grasshopper_definition": "Drawing-Tool-Projects/004-Ellipse-Sweep-Frame/004 - Ellipse Sweep Frame.gh",
+    "layer_count": 5,
+    "object_type_counts": {
+      "Curve": 11,
+      "Brep": 9,
+      "Annotation": 2
+    },
+    "rhino_model": "Drawing-Tool-Projects/004-Ellipse-Sweep-Frame/004 - Ellipse Sweep Frame.3dm",
+    "grasshopper": {
+      "document_object_count": 69,
+      "drawing_curve_input_count": 5,
+      "solution_error": null,
+      "solution_requested": true,
+      "open_ok": true,
+      "solution_ok": true
+    },
+    "index": "004",
+    "design": "Ellipse Sweep Frame",
+    "object_count": 22,
+    "curve_count": 5,
+    "absolute_tolerance": 0.001,
+    "preview_ok": true,
+    "created_at": "2026-06-24 13:55:50"
+  },
+  {
+    "unit_system": "Millimeters",
+    "model_bbox": {
+      "diagonal": 456.8763508871957,
+      "max": [
+        170.0,
+        150.0,
+        56.0
+      ],
+      "min": [
+        -170.0,
+        -150.0,
+        0.0
+      ]
+    },
+    "grasshopper_definition": "Drawing-Tool-Projects/005-Moire-Shuttle-Rake/005 - Moire Shuttle Rake.gh",
+    "layer_count": 5,
+    "object_type_counts": {
+      "Curve": 14,
+      "Brep": 16,
+      "Annotation": 2
+    },
+    "rhino_model": "Drawing-Tool-Projects/005-Moire-Shuttle-Rake/005 - Moire Shuttle Rake.3dm",
+    "grasshopper": {
+      "document_object_count": 69,
+      "drawing_curve_input_count": 8,
+      "solution_error": null,
+      "solution_requested": true,
+      "open_ok": true,
+      "solution_ok": true
+    },
+    "index": "005",
+    "design": "Moire Shuttle Rake",
+    "object_count": 32,
+    "curve_count": 8,
+    "absolute_tolerance": 0.001,
+    "preview_ok": true,
+    "created_at": "2026-06-24 13:55:51"
+  },
+  {
+    "unit_system": "Millimeters",
+    "model_bbox": {
+      "diagonal": 678.9991387917257,
+      "max": [
+        436.3627878423158,
+        150.0,
+        58.0
+      ],
+      "min": [
+        -170.0,
+        -150.0,
+        0.0
+      ]
+    },
+    "grasshopper_definition": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.gh",
+    "layer_count": 5,
+    "object_type_counts": {
+      "Curve": 8,
+      "Brep": 9,
+      "Annotation": 2
+    },
+    "rhino_model": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.3dm",
+    "grasshopper": {
+      "document_object_count": 69,
+      "drawing_curve_input_count": 1,
+      "solution_error": null,
+      "solution_requested": true,
+      "open_ok": true,
+      "solution_ok": true
+    },
+    "index": "006",
+    "design": "Cycloid Trolley",
+    "object_count": 19,
+    "curve_count": 1,
+    "absolute_tolerance": 0.001,
+    "preview_ok": true,
+    "created_at": "2026-06-24 13:55:51"
+  },
+  {
+    "unit_system": "Millimeters",
+    "model_bbox": {
+      "diagonal": 457.65052168658127,
+      "max": [
+        170.0,
+        150.0,
+        62.0
+      ],
+      "min": [
+        -170.0,
+        -150.0,
+        0.0
+      ]
+    },
+    "grasshopper_definition": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.gh",
+    "layer_count": 5,
+    "object_type_counts": {
+      "Curve": 7,
+      "Brep": 20,
+      "Annotation": 2
+    },
+    "rhino_model": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.3dm",
+    "grasshopper": {
+      "document_object_count": 69,
+      "drawing_curve_input_count": 1,
+      "solution_error": null,
+      "solution_requested": true,
+      "open_ok": true,
+      "solution_ok": true
+    },
+    "index": "007",
+    "design": "Star-Lobe Linkage",
+    "object_count": 29,
+    "curve_count": 1,
+    "absolute_tolerance": 0.001,
+    "preview_ok": true,
+    "created_at": "2026-06-24 13:55:51"
+  }
+]

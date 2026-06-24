@@ -1,0 +1,66 @@
+{
+  "rhino_models": [
+    {
+      "path": "Drawing-Tool-Projects/002-Four-Robot-Drawing-Tools/Drawing Tool Workflow 002 - Four Robot Drawing Tools.3dm", 
+      "open_ok": true, 
+      "unit_system": "Millimeters", 
+      "object_count": 121
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/003-Petal-Cam-Plotter/003 - Petal Cam Plotter.3dm", 
+      "open_ok": true, 
+      "unit_system": "Millimeters", 
+      "object_count": 19
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/004-Ellipse-Sweep-Frame/004 - Ellipse Sweep Frame.3dm", 
+      "open_ok": true, 
+      "unit_system": "Millimeters", 
+      "object_count": 22
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/005-Moire-Shuttle-Rake/005 - Moire Shuttle Rake.3dm", 
+      "open_ok": true, 
+      "unit_system": "Millimeters", 
+      "object_count": 32
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.3dm", 
+      "open_ok": true, 
+      "unit_system": "Millimeters", 
+      "object_count": 19
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.3dm", 
+      "open_ok": true, 
+      "unit_system": "Millimeters", 
+      "object_count": 29
+    }
+  ], 
+  "grasshopper_definitions": [
+    {
+      "path": "Drawing-Tool-Projects/002-Four-Robot-Drawing-Tools/Drawing Tool Workflow 002 - Robot Drawing Curves.gh", 
+      "read_ok": true
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/003-Petal-Cam-Plotter/003 - Petal Cam Plotter.gh", 
+      "read_ok": true
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/004-Ellipse-Sweep-Frame/004 - Ellipse Sweep Frame.gh", 
+      "read_ok": true
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/005-Moire-Shuttle-Rake/005 - Moire Shuttle Rake.gh", 
+      "read_ok": true
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.gh", 
+      "read_ok": true
+    }, 
+    {
+      "path": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.gh", 
+      "read_ok": true
+    }
+  ]
+}

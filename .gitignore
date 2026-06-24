@@ -1,0 +1,4 @@
+*.3dmbak
+*.tmp
+Thumbs.db
+.DS_Store

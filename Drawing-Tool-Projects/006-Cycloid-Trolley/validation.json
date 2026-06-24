@@ -1,0 +1,39 @@
+{
+  "unit_system": "Millimeters",
+  "model_bbox": {
+    "diagonal": 678.9991387917257,
+    "max": [
+      436.3627878423158,
+      150.0,
+      58.0
+    ],
+    "min": [
+      -170.0,
+      -150.0,
+      0.0
+    ]
+  },
+  "grasshopper_definition": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.gh",
+  "layer_count": 5,
+  "object_type_counts": {
+    "Curve": 8,
+    "Brep": 9,
+    "Annotation": 2
+  },
+  "rhino_model": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.3dm",
+  "grasshopper": {
+    "document_object_count": 69,
+    "drawing_curve_input_count": 1,
+    "solution_error": null,
+    "solution_requested": true,
+    "open_ok": true,
+    "solution_ok": true
+  },
+  "index": "006",
+  "design": "Cycloid Trolley",
+  "object_count": 19,
+  "curve_count": 1,
+  "absolute_tolerance": 0.001,
+  "preview_ok": true,
+  "created_at": "2026-06-24 13:55:51"
+}

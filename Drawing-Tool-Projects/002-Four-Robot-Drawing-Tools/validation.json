@@ -1,0 +1,50 @@
+{
+  "object_count": 121,
+  "layer_count": 11,
+  "grasshopper_definition": "Drawing Tool Workflow 002 - Robot Drawing Curves.gh",
+  "rhino_model": "Drawing Tool Workflow 002 - Four Robot Drawing Tools.3dm",
+  "preview": {
+    "result": "Drawing Tool Workflow 002 - Preview.png",
+    "ok": true
+  },
+  "opened_at": "2026-06-24 13:23:07",
+  "unit_system": "Millimeters",
+  "model_bbox": {
+    "min": [
+      -190.0,
+      -206.1086956521739,
+      0.0
+    ],
+    "diagonal": 1689.3904261048556,
+    "max": [
+      1380.0,
+      415.0,
+      58.0
+    ]
+  },
+  "object_type_counts": {
+    "Curve": 68,
+    "Annotation": 11,
+    "Brep": 42
+  },
+  "grasshopper": {
+    "document_object_count": 69,
+    "drawing_curve_input_count": 10,
+    "solution_requested": true,
+    "solution_ok": true,
+    "solution_error": null
+  },
+  "absolute_tolerance": 0.001,
+  "layer_counts": {
+    "02_HARMONIC_RAKE_DRAWING_PATHS": 19,
+    "04_PENDULUM_RIBBON_DRAWING_PATHS": 7,
+    "02_HARMONIC_RAKE_GEOMETRY": 14,
+    "03_GEAR_ORBIT_GEOMETRY": 34,
+    "01_SPIRAL_COMPASS_DRAWING_PATHS": 8,
+    "03_GEAR_ORBIT_DRAWING_PATHS": 6,
+    "00_SHEET_LAYOUT": 2,
+    "04_PENDULUM_RIBBON_GEOMETRY": 11,
+    "01_SPIRAL_COMPASS_GEOMETRY": 9,
+    "00_TITLE_AND_NOTES": 11
+  }
+}

@@ -11,13 +11,19 @@ Rhino 3D and Grasshopper drawing-tool projects for robot-assisted plotting workf
 
 ## Project Structure
 
-All design projects are inside `Drawing-Tool-Projects/`. Each project folder includes:
+Design projects are grouped by type:
+
+- `Drawing-Tool-Projects/`
+- `Architectural-Fabrication-Projects/`
+
+Each project folder includes:
 
 - A Rhino `.3dm` model
 - A Grasshopper `.gh` definition
 - A preview image
 - A validation report
-- A local `KRL Output/` folder for PRC robot-program exports
+
+Drawing-tool projects also include a local `KRL Output/` folder for PRC robot-program exports.
 
 ## Projects
 
@@ -29,5 +35,10 @@ All design projects are inside `Drawing-Tool-Projects/`. Each project folder inc
 | `005-Moire-Shuttle-Rake` | Standalone travelling multi-pen shuttle for moire wave drawings. |
 | `006-Cycloid-Trolley` | Standalone rolling-wheel trolley with a trochoid path. |
 | `007-Star-Lobe-Linkage` | Standalone six-bar radial linkage with a star-lobe drawing path. |
+| `008-Parametric-Facade-Screen` | Architectural laser-cut rainscreen panel system. |
+| `009-Waffle-Pavilion-Ribs` | Architectural CNC rib pavilion system. |
+| `010-Folded-Plate-Canopy` | Architectural triangulated folded-plate canopy system. |
+| `011-Acoustic-Diffuser-Wall` | Architectural CNC acoustic block-depth diffuser wall. |
+| `012-Reciprocal-Timber-Grid` | Architectural reciprocal timber grid with bolt/assembly layout. |
 
-The new standalone designs were generated as separate Rhino and Grasshopper files so each one can be opened, edited, and run independently.
+The standalone designs were generated as separate Rhino and Grasshopper files so each one can be opened, edited, and run independently.

@@ -1,96 +1,171 @@
 {
   "rhino_models": [
     {
+      "open_ok": true, 
+      "path": "Architectural-Fabrication-Projects/008-Parametric-Facade-Screen/008 - Parametric Facade Screen.3dm", 
+      "unit_system": "Millimeters", 
+      "object_count": 123
+    }, 
+    {
+      "open_ok": true, 
+      "path": "Architectural-Fabrication-Projects/009-Waffle-Pavilion-Ribs/009 - Waffle Pavilion Ribs.3dm", 
+      "unit_system": "Millimeters", 
+      "object_count": 64
+    }, 
+    {
+      "open_ok": true, 
+      "path": "Architectural-Fabrication-Projects/010-Folded-Plate-Canopy/010 - Folded Plate Canopy.3dm", 
+      "unit_system": "Millimeters", 
+      "object_count": 51
+    }, 
+    {
+      "open_ok": true, 
+      "path": "Architectural-Fabrication-Projects/011-Acoustic-Diffuser-Wall/011 - Acoustic Diffuser Wall.3dm", 
+      "unit_system": "Millimeters", 
+      "object_count": 166
+    }, 
+    {
+      "open_ok": true, 
+      "path": "Architectural-Fabrication-Projects/012-Reciprocal-Timber-Grid/012 - Reciprocal Timber Grid.3dm", 
+      "unit_system": "Millimeters", 
+      "object_count": 60
+    }, 
+    {
+      "open_ok": true, 
       "path": "Drawing-Tool-Projects/002-Four-Robot-Drawing-Tools/Drawing Tool Workflow 002 - Four Robot Drawing Tools.3dm", 
-      "object_count": 121, 
-      "open_ok": true, 
-      "unit_system": "Millimeters"
+      "unit_system": "Millimeters", 
+      "object_count": 121
     }, 
     {
+      "open_ok": true, 
       "path": "Drawing-Tool-Projects/003-Petal-Cam-Plotter/003 - Petal Cam Plotter.3dm", 
-      "object_count": 19, 
-      "open_ok": true, 
-      "unit_system": "Millimeters"
+      "unit_system": "Millimeters", 
+      "object_count": 19
     }, 
     {
+      "open_ok": true, 
       "path": "Drawing-Tool-Projects/004-Ellipse-Sweep-Frame/004 - Ellipse Sweep Frame.3dm", 
-      "object_count": 22, 
-      "open_ok": true, 
-      "unit_system": "Millimeters"
+      "unit_system": "Millimeters", 
+      "object_count": 22
     }, 
     {
+      "open_ok": true, 
       "path": "Drawing-Tool-Projects/005-Moire-Shuttle-Rake/005 - Moire Shuttle Rake.3dm", 
-      "object_count": 32, 
-      "open_ok": true, 
-      "unit_system": "Millimeters"
+      "unit_system": "Millimeters", 
+      "object_count": 32
     }, 
     {
+      "open_ok": true, 
       "path": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.3dm", 
-      "object_count": 19, 
-      "open_ok": true, 
-      "unit_system": "Millimeters"
+      "unit_system": "Millimeters", 
+      "object_count": 19
     }, 
     {
-      "path": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.3dm", 
-      "object_count": 29, 
       "open_ok": true, 
-      "unit_system": "Millimeters"
+      "path": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.3dm", 
+      "unit_system": "Millimeters", 
+      "object_count": 29
     }
   ], 
   "grasshopper_definitions": [
     {
-      "path": "Drawing-Tool-Projects/002-Four-Robot-Drawing-Tools/Drawing Tool Workflow 002 - Robot Drawing Curves.gh", 
-      "document_object_count": 69, 
-      "solution_error": null, 
       "open_ok": true, 
+      "document_object_count": 3, 
+      "solution_requested": true, 
+      "solution_ok": true, 
+      "drawing_curve_input_count": null, 
+      "path": "Architectural-Fabrication-Projects/008-Parametric-Facade-Screen/008 - Parametric Facade Screen.gh", 
+      "solution_error": null
+    }, 
+    {
+      "open_ok": true, 
+      "document_object_count": 3, 
+      "solution_requested": true, 
+      "solution_ok": true, 
+      "drawing_curve_input_count": null, 
+      "path": "Architectural-Fabrication-Projects/009-Waffle-Pavilion-Ribs/009 - Waffle Pavilion Ribs.gh", 
+      "solution_error": null
+    }, 
+    {
+      "open_ok": true, 
+      "document_object_count": 3, 
+      "solution_requested": true, 
+      "solution_ok": true, 
+      "drawing_curve_input_count": null, 
+      "path": "Architectural-Fabrication-Projects/010-Folded-Plate-Canopy/010 - Folded Plate Canopy.gh", 
+      "solution_error": null
+    }, 
+    {
+      "open_ok": true, 
+      "document_object_count": 3, 
+      "solution_requested": true, 
+      "solution_ok": true, 
+      "drawing_curve_input_count": null, 
+      "path": "Architectural-Fabrication-Projects/011-Acoustic-Diffuser-Wall/011 - Acoustic Diffuser Wall.gh", 
+      "solution_error": null
+    }, 
+    {
+      "open_ok": true, 
+      "document_object_count": 3, 
+      "solution_requested": true, 
+      "solution_ok": true, 
+      "drawing_curve_input_count": null, 
+      "path": "Architectural-Fabrication-Projects/012-Reciprocal-Timber-Grid/012 - Reciprocal Timber Grid.gh", 
+      "solution_error": null
+    }, 
+    {
+      "open_ok": true, 
+      "document_object_count": 69, 
+      "solution_requested": true, 
+      "solution_ok": true, 
       "drawing_curve_input_count": 10, 
-      "solution_requested": true, 
-      "solution_ok": true
+      "path": "Drawing-Tool-Projects/002-Four-Robot-Drawing-Tools/Drawing Tool Workflow 002 - Robot Drawing Curves.gh", 
+      "solution_error": null
     }, 
     {
+      "open_ok": true, 
+      "document_object_count": 69, 
+      "solution_requested": true, 
+      "solution_ok": true, 
+      "drawing_curve_input_count": 1, 
       "path": "Drawing-Tool-Projects/003-Petal-Cam-Plotter/003 - Petal Cam Plotter.gh", 
-      "document_object_count": 69, 
-      "solution_error": null, 
-      "open_ok": true, 
-      "drawing_curve_input_count": 1, 
-      "solution_requested": true, 
-      "solution_ok": true
+      "solution_error": null
     }, 
     {
-      "path": "Drawing-Tool-Projects/004-Ellipse-Sweep-Frame/004 - Ellipse Sweep Frame.gh", 
-      "document_object_count": 69, 
-      "solution_error": null, 
       "open_ok": true, 
+      "document_object_count": 69, 
+      "solution_requested": true, 
+      "solution_ok": true, 
       "drawing_curve_input_count": 5, 
-      "solution_requested": true, 
-      "solution_ok": true
+      "path": "Drawing-Tool-Projects/004-Ellipse-Sweep-Frame/004 - Ellipse Sweep Frame.gh", 
+      "solution_error": null
     }, 
     {
-      "path": "Drawing-Tool-Projects/005-Moire-Shuttle-Rake/005 - Moire Shuttle Rake.gh", 
-      "document_object_count": 69, 
-      "solution_error": null, 
       "open_ok": true, 
+      "document_object_count": 69, 
+      "solution_requested": true, 
+      "solution_ok": true, 
       "drawing_curve_input_count": 8, 
-      "solution_requested": true, 
-      "solution_ok": true
+      "path": "Drawing-Tool-Projects/005-Moire-Shuttle-Rake/005 - Moire Shuttle Rake.gh", 
+      "solution_error": null
     }, 
     {
+      "open_ok": true, 
+      "document_object_count": 69, 
+      "solution_requested": true, 
+      "solution_ok": true, 
+      "drawing_curve_input_count": 1, 
       "path": "Drawing-Tool-Projects/006-Cycloid-Trolley/006 - Cycloid Trolley.gh", 
-      "document_object_count": 69, 
-      "solution_error": null, 
-      "open_ok": true, 
-      "drawing_curve_input_count": 1, 
-      "solution_requested": true, 
-      "solution_ok": true
+      "solution_error": null
     }, 
     {
-      "path": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.gh", 
-      "document_object_count": 69, 
-      "solution_error": null, 
       "open_ok": true, 
-      "drawing_curve_input_count": 1, 
+      "document_object_count": 69, 
       "solution_requested": true, 
-      "solution_ok": true
+      "solution_ok": true, 
+      "drawing_curve_input_count": 1, 
+      "path": "Drawing-Tool-Projects/007-Star-Lobe-Linkage/007 - Star-Lobe Linkage.gh", 
+      "solution_error": null
     }
   ]
 }

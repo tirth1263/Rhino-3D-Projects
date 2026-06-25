@@ -1,0 +1,25 @@
+{
+  "preview_geometry_count": 12, 
+  "created_at": "2026-06-25 14:26:08", 
+  "design": "Waffle Pavilion Ribs", 
+  "index": "009", 
+  "preview_ok": true, 
+  "grasshopper": {
+    "open_ok": true, 
+    "solution_requested": true, 
+    "solution_ok": true, 
+    "solution_error": null, 
+    "document_object_count": 3
+  }, 
+  "unit_system": "Millimeters", 
+  "absolute_tolerance": 0.001, 
+  "rhino_model": "Architectural-Fabrication-Projects/009-Waffle-Pavilion-Ribs/009 - Waffle Pavilion Ribs.3dm", 
+  "object_type_counts": {
+    "Brep": 12, 
+    "Curve": 50, 
+    "Annotation": 2
+  }, 
+  "grasshopper_definition": "Architectural-Fabrication-Projects/009-Waffle-Pavilion-Ribs/009 - Waffle Pavilion Ribs.gh", 
+  "curve_count": 49, 
+  "object_count": 64
+}
